@@ -1,0 +1,26 @@
+{
+  "name": "pi-codex-web-search",
+  "version": "0.1.0",
+  "description": "Pi package that adds a Codex-powered web_search tool",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "codex",
+    "web-search"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  }
+}
